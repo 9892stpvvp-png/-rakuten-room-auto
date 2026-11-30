@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-10-27",
-      "item_code": "bathroom:10002859",
-      "category": "収納",
-      "group_label": "便利グッズ"
-    },
-    {
       "date": "2026-10-28",
       "item_code": "bathroom:10002859",
       "category": "収納",
@@ -178,6 +172,12 @@
       "date": "2026-11-30",
       "item_code": "roomy:10001252",
       "category": "収納",
+      "group_label": "便利グッズ"
+    },
+    {
+      "date": "2026-12-01",
+      "item_code": "liberesta:10000108",
+      "category": "家電",
       "group_label": "便利グッズ"
     }
   ]
