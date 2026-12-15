@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-11",
-      "item_code": "kurouto-shop:10004362",
-      "category": "収納",
-      "group_label": "便利グッズ"
-    },
-    {
       "date": "2026-11-13",
       "item_code": "higasa:10000079",
       "category": "ファッション",
@@ -177,6 +171,12 @@
     {
       "date": "2026-12-14",
       "item_code": "liberesta:10000108",
+      "category": "家電",
+      "group_label": "便利グッズ"
+    },
+    {
+      "date": "2026-12-15",
+      "item_code": "milicute-himawari:10000017",
       "category": "家電",
       "group_label": "便利グッズ"
     }
