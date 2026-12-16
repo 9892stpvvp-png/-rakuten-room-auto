@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-13",
-      "item_code": "higasa:10000079",
-      "category": "ファッション",
-      "group_label": "便利グッズ"
-    },
-    {
       "date": "2026-11-14",
       "item_code": "bathroom:10002859",
       "category": "収納",
@@ -179,6 +173,12 @@
       "item_code": "milicute-himawari:10000017",
       "category": "家電",
       "group_label": "便利グッズ"
+    },
+    {
+      "date": "2026-12-16",
+      "item_code": "f222101-fuji:10000911",
+      "category": "日用品",
+      "group_label": "消耗品"
     }
   ]
 }
