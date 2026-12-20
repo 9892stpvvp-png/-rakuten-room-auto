@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-18",
-      "item_code": "imaifarm:10000630",
-      "category": "食品",
-      "group_label": "消耗品"
-    },
-    {
       "date": "2026-11-19",
       "item_code": "omutsufactory:10004242",
       "category": "ベビー用品",
@@ -179,6 +173,12 @@
       "item_code": "hankos:10000556",
       "category": "ベビー用品",
       "group_label": "消耗品"
+    },
+    {
+      "date": "2026-12-20",
+      "item_code": "liberesta:10000108",
+      "category": "家電",
+      "group_label": "便利グッズ"
     }
   ]
 }
